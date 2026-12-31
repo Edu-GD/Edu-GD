@@ -1,54 +1,81 @@
-# 👋 ¡Hola! Soy Edu García 👨‍💻
+<img src="assets/cabecera.webp" width="100%" alt="Edu Garcia, desarrollador full-stack y diseñador web freelance en Barcelona y en remoto">
 
-> Desarrollador **Backend Junior** especializado en la construcción de APIs y sistemas con **Java** y **Spring**.
+# Diseño y programo productos digitales, de la idea al código
 
----
+Soy Edu Garcia, desarrollador full-stack y diseñador web freelance. En [edugdstudio](https://edugdstudio.com) hago webs, aplicaciones y software a medida para negocios, y me ocupo de todo: entender qué hace falta, diseñarlo, programarlo y ponerlo en marcha.
 
-## 💡 Sobre Mí
+**[Ver mi trabajo](https://edugdstudio.com)** &nbsp;·&nbsp; **[Escribirme](mailto:hola@edugdstudio.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/edugd)**
 
-Soy un apasionado de la lógica y la arquitectura del software. Mi enfoque principal es el desarrollo **backend** robusto, escalable y eficiente, utilizando los *frameworks* líderes de la industria.
+## Actividad
 
-* **Especialidad:** Desarrollo de APIs RESTful y servicios web.
-* **Aprendiendo actualmente:** Profundizando en **Spring Security** y arquitectura de **Microservicios**.
-* **Colaboración:** Me gusta trabajar en equipo y aplicar buenas prácticas de código (SOLID, Clean Code).
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/actividad-movil.svg">
+  <img src="assets/actividad.svg" width="100%" alt="Contribuciones de Edu Garcia en GitHub, mes a mes, durante los últimos 12 meses">
+</picture>
 
----
+El código de mis clientes y de mis productos es privado. Aquí se ve el ritmo de trabajo; el resultado, en cada web.
 
-## ⚙️ Stack de Tecnologías
+## Proyectos
 
-Estas son las principales herramientas y lenguajes que manejo:
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://giratia.com"><img src="assets/giratia.webp" width="100%" alt="Página de inicio de Giratia"></a>
+      <h3><a href="https://giratia.com">Giratia</a></h3>
+      <p>Producto propio. Facturas, presupuestos, gastos e impuestos para autónomos y pymes, con un escáner que convierte la foto de un tique en datos.</p>
+      <p><sub>Next.js · Supabase · Drizzle · Stripe · Claude API</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://trastersalfara.com"><img src="assets/trasters.webp" width="100%" alt="Página de inicio de Trasters Alfara"></a>
+      <h3><a href="https://trastersalfara.com">Trasters Alfara</a></h3>
+      <p>Un negocio de trasteros que funciona sin recepción: contrato firmado desde el móvil, panel de gestión, cobros y facturas.</p>
+      <p><sub>JavaScript · Supabase · Vercel · Resend</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://cransmontanaski.ch"><img src="assets/cransmontana.webp" width="100%" alt="Página de inicio de Crans Montana Ski"></a>
+      <h3><a href="https://cransmontanaski.ch">Crans Montana Ski</a></h3>
+      <p>Rediseño de la web de una escuela de esquí suiza, en inglés, francés y alemán, con un blog que escriben ellos mismos.</p>
+      <p><sub>Next.js · Tailwind CSS · GSAP · Lenis · Resend</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://auxili.net"><img src="assets/auxili.webp" width="100%" alt="Página de inicio de Auxili"></a>
+      <h3><a href="https://auxili.net">Auxili</a></h3>
+      <p>Web oficial de una banda de reggae, con agenda de conciertos y un editor propio para que la actualice el grupo.</p>
+      <p><sub>Next.js · React · TypeScript · Lenis</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sentitestudi.com"><img src="assets/sentitestudi.webp" width="100%" alt="Página de inicio de Sentit Estudi"></a>
+      <h3><a href="https://sentitestudi.com">Sentit Estudi</a></h3>
+      <p>Portfolio y blog en tres idiomas para un estudio de diseño gráfico, donde la obra manda y la interfaz acompaña.</p>
+      <p><sub>Next.js · React · TypeScript · Tailwind CSS</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://annarealfood.com"><img src="assets/annarealfood.webp" width="100%" alt="Página de inicio de annarealfood"></a>
+      <h3><a href="https://annarealfood.com">annarealfood</a></h3>
+      <p>Recetario con buscador, portfolio para marcas y panel de gestión para una creadora de contenido.</p>
+      <p><sub>Next.js · Neon · Drizzle · Tailwind CSS · Stripe</sub></p>
+    </td>
+  </tr>
+</table>
 
-| Categoría | Tecnologías |
+## Con qué trabajo
+
+| | |
 | :--- | :--- |
-| **Lenguaje Principal** | **Java** |
-| **Frameworks** | **Spring Boot**, Spring MVC, JPA/Hibernate |
-| **Base de Datos** | **MySQL** |
-| **Control de Versiones** | **Git**, GitHub |
-| **Herramientas/Otros** | Maven |
+| **Frontend** | Next.js, React, TypeScript, Tailwind CSS, GSAP, Motion |
+| **Backend y datos** | Node.js, PostgreSQL, Supabase, Neon, Drizzle ORM |
+| **IA** | Claude Code, Claude API, servidores MCP y agentes en paralelo |
+| **Móvil** | Capacitor para iOS y Android |
+| **Calidad** | Vitest, Playwright, GitHub Actions |
 
----
+Desarrollo con Claude Code y con método: cada cambio pasa por build, pruebas y revisión en el navegador antes de publicarse.
 
-## 📈 Mi Actividad en GitHub
+## ¿Trabajamos juntos?
 
-Puedes ver mis contribuciones y lenguajes más utilizados a continuación.
+Estoy disponible para proyectos freelance, en remoto o en Barcelona.
 
-> **Nota:** Estos gráficos se actualizan automáticamente. Si las imágenes no se ven, asegúrate de que tu nombre de usuario (**`Edu-GD`**) es correcto en los enlaces.
-
-### 📊 Estadísticas de GitHub
-[![Estadísticas de GitHub](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Edu-GD&show_icons=true&theme=radical&hide_border=true)](https://github.com/Edu-GD)
-
-### 🧑‍💻 Lenguajes principales
-[![Lenguajes Top](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Edu-GD&layout=compact&theme=radical&hide_border=true)](https://github.com/Edu-GD)
-
----
-
-## 📧 Contacto
-
-Siempre estoy abierto a conectar con otros profesionales y escuchar sobre nuevas oportunidades.
-
-| Plataforma | Enlace |
-| :--- | :--- |
-| **LinkedIn** | [linkedin.com/in/edu-garcia-84a89822b](https://www.linkedin.com/in/edu-garcia-84a89822b/) |
-| **Correo Electrónico** | `egarciadevesa@gmail.com` |
-
----
+**[hola@edugdstudio.com](mailto:hola@edugdstudio.com)** &nbsp;·&nbsp; **[edugdstudio.com](https://edugdstudio.com)**
