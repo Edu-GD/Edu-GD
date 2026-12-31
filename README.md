@@ -64,13 +64,11 @@ El código de mis clientes y de mis productos es privado. Aquí se ve el ritmo d
 
 ## Con qué trabajo
 
-| | |
-| :--- | :--- |
-| **Frontend** | Next.js, React, TypeScript, Tailwind CSS, GSAP, Motion |
-| **Backend y datos** | Node.js, PostgreSQL, Supabase, Neon, Drizzle ORM |
-| **IA** | Claude Code, Claude API, servidores MCP y agentes en paralelo |
-| **Móvil** | Capacitor para iOS y Android |
-| **Calidad** | Vitest, Playwright, GitHub Actions |
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, GSAP, Motion
+- **Backend y datos:** Node.js, PostgreSQL, Supabase, Neon, Drizzle ORM
+- **IA:** Claude Code, Claude API, servidores MCP y agentes en paralelo
+- **Móvil:** Capacitor para iOS y Android
+- **Calidad:** Vitest, Playwright, GitHub Actions
 
 Desarrollo con Claude Code y con método: cada cambio pasa por build, pruebas y revisión en el navegador antes de publicarse.
 
